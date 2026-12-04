@@ -1,0 +1,19 @@
+<html>
+  <head>
+    <title>My App</title>
+  </head>
+  <body>
+    <h1>Messages</h1>
+    
+    <ul>
+      <% messages.forEach((message, i) => { %>
+        <li>
+          <span><%= message.text %> </span>
+          <span><%= messages[i].text %></span>
+          <span><%= message.added.toLocaleString() %></span>
+        </li>      
+      <% }); %>
+    </ul>
+    
+  </body>
+</html>
